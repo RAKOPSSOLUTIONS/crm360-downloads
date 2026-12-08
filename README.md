@@ -1,11 +1,12 @@
-# CRM 360 — Téléchargements
+# CRM360 — Téléchargements
 
-Applications du CRM 360.
+Applications CRM360.
 
-- Windows : `CRM-360-Windows.exe`
-- macOS Apple Silicon : `CRM-360-macOS-AppleSilicon.dmg`
-- macOS Intel : `CRM-360-macOS-Intel.dmg`
+- Windows : `CRM360-Windows.exe`
+- macOS Apple Silicon : `CRM360-macOS-AppleSilicon.dmg`
+- macOS Intel : `CRM360-macOS-Intel.dmg`
 - Android : `CRM-360-Android.apk`
-- iOS (non signé) : `CRM-360-iOS-unsigned.ipa`
+
+Sur iPhone, utilisez la version web dans le navigateur : https://crm360.rakopssolutions.com
 
 Derniers fichiers : voir la [dernière release](../../releases/latest).
